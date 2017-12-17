@@ -20,11 +20,11 @@ syntax: interface InterfaceName
 > * If access specifier is omitted, then interface will be available within the same package. 
 > * Variables can be declared inside of interface declarations. They are implicitly final and static.
 
-Example: ``public interface Car
+Example: public interface Car
 
-> Nested Interface - Defined within scope of class 
+**Nested Interface - Defined within scope of class**
+
 Example: 
-***
 
 ``
 // This class contains a member interface.
@@ -37,4 +37,21 @@ class A {
 // B implements the nested interface.
 class B implements A.NestedIF {...}
 ``
+
+**Default Interface Method**
+> Addition of a default method will not cause preexisting code to break
+
+``
+default String getString() {
+ return "Default String";
+ }
+``
+
+**Static Methods in an interface**
+> Like static methods in a class, a static method defined by an interface can be called independently of any object.
+
+``// This is a static interface method.
+ static int getDefaultNumber() {
+ return 0;
+ }``
 
