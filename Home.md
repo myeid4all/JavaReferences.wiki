@@ -8,3 +8,9 @@ Syntax: int ... args
 > * There is one more restriction to be aware of: there must be only one varargs parameter.
 
 Example: int doIt(int a, int b, double c, int ... vals) 
+
+### Final Keyword
+syntax: final (variable, class or method)
+> Use for declare named constant and inheritance (Class and Methods). Inheritance enforces class can can't be extended and methods can't be overridden. 
+
+Example: final void meth() 
