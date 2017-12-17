@@ -1,4 +1,4 @@
-Enumeration are names constants that are class type and can't be instantiated. Each is implicitly declared as a public, static final member of enum Class. 
+Enumeration are names constants that are class type and can't be instantiated. Each is implicitly declared as a public, static final member of enum Class. First, an enumeration can’t inherit another class. Second, an enum cannot be a superclass.
 >Syntax: enum objName
 ```
 // An enumeration of apple varieties.
@@ -39,7 +39,9 @@ Apple(int p) { price = p; }
 int getPrice() { return price; }
 }
 ```
-When the variable ap is declared in main( ), the constructor for Apple is called once for each constant that is specified. Notice how the arguments to the constructor are specified, by putting them inside parentheses after each constant
+When the variable ap is declared in main( ), the constructor for Apple is called once for each constant that is specified. Notice how the arguments to the constructor are specified, by putting them inside parentheses after each constant. Also supports default constructor if no value was specified for enum constant.
 
-Ex: Apple.Winesap.getPrice()
+>Ex: Apple.Winesap.getPrice()
+>
 
+**ordinal value** - Represents enum ordinal value that starts from zero 
