@@ -8,7 +8,6 @@ Syntax: int ... args
 However, the variable-length parameter must be the last parameter declared by the
 method. Can accept no value and values can be queried as regular array
 >
-`There is one more restriction to be aware of: there must be only one varargs parameter. ```
-
+<There is one more restriction to be aware of: there must be only one varargs parameter.>
 
 Example: int doIt(int a, int b, double c, int ... vals) 
