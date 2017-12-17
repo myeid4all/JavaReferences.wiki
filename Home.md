@@ -6,6 +6,8 @@ Welcome to the MyReferences wiki!
 Syntax: int ... args
 > A method can have “normal” parameters along with a variable-length parameter.
 However, the variable-length parameter must be the last parameter declared by the
-method. Can accept no value and values can be queried as regular array>
+method. Can accept no value and values can be queried as regular array
+`There is one more restriction to be aware of: there must be only one varargs parameter. ``
+>
 
 Example: int doIt(int a, int b, double c, int ... vals) 
