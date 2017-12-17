@@ -1,13 +1,13 @@
 Welcome to the MyReferences wiki!
 
-# JDK 1.8 Notes
+<h1>JDK 1.8 Notes</h1>
 
-### VARG - Variable Length Arguments
+<h2>VARG - Variable Length Arguments</h2>
 Syntax: int ... args
 > * A method can have “normal” parameters along with a variable-length parameter. However, the variable-length parameter must be the last parameter declared by the method. Can accept no value and values can be queried as regular array
 > * There is one more restriction to be aware of: there must be only one varargs parameter.
 
-Example: int doIt(int a, int b, double c, int ... vals) 
+Example: int doIt(int a, int b, double c, int ... vals)
 
 ### Final Keyword
 syntax: final (variable, class or method)
@@ -20,10 +20,14 @@ syntax: interface InterfaceName
 > * If access specifier is omitted, then interface will be available within the same package. 
 > * Variables can be declared inside of interface declarations. They are implicitly final and static.
 
-Example: public interface Car
+Example: ``public interface Car
 
 > Nested Interface - Defined within scope of class 
-Example: // This class contains a member interface.
+Example: 
+***
+
+``
+// This class contains a member interface.
 class A {
  // this is a nested interface
  public interface NestedIF {
@@ -32,5 +36,5 @@ class A {
 }
 // B implements the nested interface.
 class B implements A.NestedIF {...}
-
+``
 
