@@ -8,3 +8,8 @@
 Byte streams are defined by using two class hierarchies. At the top are two abstract classes: InputStream and OutputStream. Each of these abstract classes has several concrete subclasses that handle the differences among various devices, such as disk files, network connections, and even memory buffers
 
 ![ByteStream Classes](https://github.com/myeid4all/MyReferences/blob/master/images/JavaBytStream.png)
+
+
+**Character Stream Classes**
+Character streams are defined by using two class hierarchies. At the top are two abstract classes: Reader and Writer. These abstract classes handle Unicode character streams. Java has several concrete subclasses of each of these.
+
