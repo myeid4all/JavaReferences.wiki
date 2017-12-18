@@ -213,3 +213,16 @@ Another way to obtain the repeated annotations is to use one of the new methods 
 ````
 Annotation[] annos = m.getAnnotationsByType(MyAnno.class);
 ````
+
+**Some Restrictions**
+>
+There are a number of restrictions that apply to annotation declarations. First, no
+annotation can inherit another. Second, all methods declared by an annotation must
+be without parameters. Furthermore, they must return one of the following:
+* A primitive type, such as int or double
+* An object of type String or Class
+* An enum type
+* Another annotation type
+* An array of one of the preceding types
+* Annotations cannot be generic. In other words, they cannot take type parameters.
+
