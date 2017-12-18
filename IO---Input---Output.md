@@ -13,3 +13,4 @@ Byte streams are defined by using two class hierarchies. At the top are two abst
 **Character Stream Classes**
 Character streams are defined by using two class hierarchies. At the top are two abstract classes: Reader and Writer. These abstract classes handle Unicode character streams. Java has several concrete subclasses of each of these.
 
+![Character Stream Classes](https://github.com/myeid4all/MyReferences/blob/master/images/JavaCharStream.png)
