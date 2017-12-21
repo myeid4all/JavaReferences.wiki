@@ -37,3 +37,12 @@ if(isEven.test(10)) System.out.println("10 is even");
 It is also possible to explicitly specify the type of a parameter in a lambda expression
 >(int n) -> (n % 2)==0
 
+Here is an important point about multiple parameters in a lambda expression: If you
+need to explicitly declare the type of a parameter, then all of the parameters must have
+declared types. 
+````
+For example, this is legal:
+(int n, int d) -> (n % d) == 0
+But this is not:
+(int n, d) -> (n % d) == 0
+````
