@@ -2,7 +2,7 @@
 
 **Parallel Processing** - handling of for-each style operations, and the new stream API, which supports pipeline operations on data
 
-Lambda Expressions are two constructs. The first is the lambda expression, itself. The second is the functional interface. Its an _**anonymous (that is, unnamed) method**_. However, this method is not executed on its own. Instead, it is used to implement a method defined by a functional interface and results in a form of anonymous class
+Lambda Expressions are two constructs. The first is the lambda expression, itself. The second is the _**functional interface**_. Its an _**anonymous (that is, unnamed) method**_. However, this method is not executed on its own. Instead, it is used to implement a method defined by a functional interface and results in a form of anonymous class
 
 
 
