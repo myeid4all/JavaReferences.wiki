@@ -4,5 +4,18 @@
 
 Lambda Expressions are two constructs. The first is the lambda expression, itself. The second is the _**functional interface**_. Its an _**anonymous (that is, unnamed) method**_. However, this method is not executed on its own. Instead, it is used to implement a method defined by a functional interface and results in a form of anonymous class
 
+````
+class LambdaDemo {
+public static void main(String args[])
+{
+MyNumber myNum; // declare an interface reference
+// Here, the lambda expression is simply a constant expression.
+// When it is assigned to myNum, a class instance is
+// constructed in which the lambda expression implements
+// the getValue() method in MyNumber.
+myNum = () -> 123.45
+// Call getValue(), which is provided by the previously assigned
+// lambda expression.
+System.out.println("A fixed value: " + myNum.getValue());
 
-
+````
