@@ -19,3 +19,21 @@ myNum = () -> 123.45
 System.out.println("A fixed value: " + myNum.getValue());
 
 ````
+Parameterized Expressions
+````
+// Another functional interface.
+interface NumericTest {
+boolean test(int n);
+}
+...
+
+// A lambda expression that tests if a number is even.
+NumericTest isEven = (n) -> (n % 2)==0;
+if(isEven.test(10)) System.out.println("10 is even");
+
+````
+>Notice that the type of n is not specified. Rather, its type is inferred from the context. In this case, its type is inferred from the parameter type of test( ) as defined by the NumericTest interface
+
+It is also possible to explicitly specify the type of a parameter in a lambda expression
+>(int n) -> (n % 2)==0
+
