@@ -45,17 +45,19 @@ class B implements A.NestedIF {...}
 **Default Interface Method**
 > Addition of a default method will not cause preexisting code to break
 
-``
+````
 default String getString() {
  return "Default String";
  }
-``
+````
 
 **Static Methods in an interface**
 > Like static methods in a class, a static method defined by an interface can be called independently of any object.
 
-``// This is a static interface method.
+````
+// This is a static interface method.
  static int getDefaultNumber() {
  return 0;
- }``
+ }
+````
 
