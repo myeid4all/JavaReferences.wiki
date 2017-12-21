@@ -46,3 +46,50 @@ For example, this is legal:
 But this is not:
 (int n, d) -> (n % d) == 0
 ````
+_**Block Lambdas**_
+One key difference, however, is that you must explicitly use a return statement to return a value. This is necessary because a block lambda body does not represent a single expression.
+````
+// A block lambda that computes the factorial of an int value.
+// A block lambda that computes the factorial of an int value.
+interface NumericFunc {
+	int func(int n);
+}
+class BlockLambdaDemo {
+	public static void main(String args[]) {
+		// This block lambda computes the factorial of an int value.
+		NumericFunc factorial = (n)->{
+			int result = 1;
+			for (int i = 1; i <= n; i++)
+				result = i * result;
+			return result;
+		};
+		System.out.println("The factoral of 3 is " + factorial.func(3));
+		System.out.println("The factoral of 5 is " + factorial.func(5));
+	}
+}
+````
+When a return statement occurs within a lambda expression, it simply causes a return from the lambda. It
+does not cause an enclosing method to return.
+
+**A lambda expression, itself, cannot specify type parameters. Thus, a lambda expression cannot be generic.** However, the functional interface associated with a lambda expression can be generic. 
+````
+// Use a generic functional interface with lambda expressions.
+// A generic functional interface.
+interface SomeFunc < T > {
+	T func(T t);
+}
+class GenericFunctionalInterfaceDemo {
+	public static void main(String args[]) {
+		// Use a String-based version of SomeFunc.
+		SomeFunc < String > reverse = (str)->{
+			String result = "";
+			int i;
+			for (i = str.length() - 1; i >= 0; i--)
+				result += str.charAt(i);
+			return result;
+		};
+		System.out.println("Lambda reversed is " + reverse.func("Lambda"));
+       }
+}
+````
+
