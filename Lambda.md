@@ -200,5 +200,6 @@ MyClass mc = myClassCons.func(100);
 // Create a reference to the MyClass<T> constructor.
 MyFunc<Integer> myClassCons = MyClass<Integer>::new;
 ````
-**Predefined Functional Interface **
+**Predefined Functional Interface**
+![](https://github.com/myeid4all/MyReferences/blob/master/PreDefinedFunctionalInterface.png)
 
