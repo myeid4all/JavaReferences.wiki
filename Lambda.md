@@ -93,3 +93,112 @@ class GenericFunctionalInterfaceDemo {
 }
 ````
 
+**Lambda Exceptions**
+A lambda expression can throw an exception. However, it if throws a checked exception, then that exception must be compatible with the exception(s) listed in the throws clause of the abstract method in the functional interface.
+````
+interface DoubleNumericArrayFunc {
+   double func(double[] n) throws EmptyArrayException;
+}
+````
+**Variable Capture**
+>Lambda expression can use an instance or static variable defined by its enclosing class.A lambda expression also has access to this (both explicitly and implicitly), which refers to the invoking instance of the lambda expression’s enclosing class. Thus, a lambda expression can obtain or set the value of an instance or static variable and call a method defined by its enclosing class.
+
+When lambda expression uses a local variable from its enclosing scope, a special situation is created that is referred to as a **variable capture**. In this case, a lambda expression may only use local variables that are effectively final. There is no need to explicitly declare such a variable as final
+>It is important to understand that a local variable of the enclosing scope cannot be modified by the lambda expression
+````
+// A local variable that can be captured.
+int num = 10;
+MyFunc myLambda = (n)->{
+	// This use of num is OK. It does not modify num.
+	int v = num + n;
+	// However, the following is illegal because it attempts
+	// to modify the value of num.
+	// num++;
+}
+````
+**Method References** 
+
+A method reference provides a way to refer to a method without executing it. When evaluated, a method reference also creates an instance of the functional interface.
+
+_Method References to static Methods_
+> ClassName::methodName
+````
+// A functional interface for string operations.
+interface StringFunc {
+  String func(String n);
+}
+...
+// This class defines a static method called strReverse().
+class MyStringOps {
+  // A static method that reverses a string.
+  static String strReverse(String str) {
+  ...
+  }
+}
+...
+class MethodRefDemo {
+  // This method has a functional interface as the type of
+  // its first parameter. Thus, it can be passed any instance
+  // of that interface, including a method reference.
+  static String stringOp(StringFunc sf, String s) {
+    return sf.func(s);
+  }
+}
+...
+// Here, a method reference to strReverse is passed to stringOp().
+outStr = stringOp(MyStringOps::strReverse, inStr);
+
+````
+_Method References to Instance Methods_
+
+Instance method on a specific object, use this basic syntax: 
+>objRef::methodName
+````
+// Create a MyStringOps object.
+MyStringOps strOps = new MyStringOps( );
+// Now, a method reference to the instance method strReverse
+// is passed to stringOp().
+outStr = stringOp(strOps::strReverse, inStr);
+````
+Instance method on a Class, use this basic syntax: 
+>ClassName::instanceMethodName
+
+**Constructor References**
+
+Syntax
+>classname::new
+````
+// MyFunc is a functional interface whose method returns MyClass
+interface MyFunc {
+ MyClass func(int n);
+}
+...
+class MyClass {
+	private int val;
+	// This constructor takes an argument.
+	MyClass(int v) {
+		val = v;
+	}
+	// This is the default constructor.
+	MyClass() {
+		val = 0;
+	}
+	// ...
+	int getVal() {
+		return val;
+	};
+}
+...
+// Create a reference to the MyClass constructor. Because func() in MyFunc takes an argument, 
+//new refers to the parameterized constructor in MyClass, not the default constructor.
+MyFunc myClassCons = MyClass::new;
+// Create an instance of MyClass via that constructor reference.
+MyClass mc = myClassCons.func(100);
+
+...
+//Use of Generics 
+// Create a reference to the MyClass<T> constructor.
+MyFunc<Integer> myClassCons = MyClass<Integer>::new;
+````
+**Predefined Functional Interface **
+
