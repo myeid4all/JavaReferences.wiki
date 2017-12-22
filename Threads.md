@@ -80,6 +80,6 @@ Value State
 **WAITING** A thread that has suspended execution because it is waiting for some action to occur. For example, it is waiting because of a call to a non-timeout version of wait( ) or join( ).
 
 **ThreadGroup**
->ThreadGroup creates a group of threads. It defines these two constructors:
-ThreadGroup(String groupName)
+ThreadGroup creates a group of threads. It defines these two constructors:
+>ThreadGroup(String groupName)
 ThreadGroup(ThreadGroup parentOb, String groupName)
