@@ -46,7 +46,7 @@ Methods
 ````
 int length()
 int capacity()
-void ensureCapacity(int minCapacity) - preallocate room for a certain number of characters after a StringBuffer has
-been constructed
+//preallocate room for a certain number of characters after a StringBuffer hasbeen constructed
+void ensureCapacity(int minCapacity)
 
 ````
