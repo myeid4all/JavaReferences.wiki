@@ -44,5 +44,10 @@ ProccessBuilder(String ... args)
 > The System class holds a collection of static methods and variables. The standard input, output, and error output of the Java run time are stored in the in, out, and err variables.
 
 **Environment Properties**
+>System.getProperty("user.dir")
 
+![](https://github.com/myeid4all/MyReferences/blob/master/images/EnviornmentProperties.png)
+
+**Compiler**
+>The Compiler class supports the creation of Java environments in which Java bytecode is compiled into executable code rather than interpreted.
 
