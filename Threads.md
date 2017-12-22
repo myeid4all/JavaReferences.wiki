@@ -78,3 +78,8 @@ Value State
 **TIMED_WAITING** A thread that has suspended execution for a specified period of time, such as when it has called sleep( ). This state is also entered when a timeout version of wait( ) or join( ) is called.
 >
 **WAITING** A thread that has suspended execution because it is waiting for some action to occur. For example, it is waiting because of a call to a non-timeout version of wait( ) or join( ).
+
+**ThreadGroup**
+>ThreadGroup creates a group of threads. It defines these two constructors:
+ThreadGroup(String groupName)
+ThreadGroup(ThreadGroup parentOb, String groupName)
