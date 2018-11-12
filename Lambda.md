@@ -1,5 +1,11 @@
-**Lambda Expressions** - New syntax elements that increase the expressive power of the language. Also referred as referred to as _**closures**_. In the process, they streamline the way that certain common constructs are implemented. The addition of lambda expressions also provided the catalyst for other new Java features, including the default method which lets you define default behavior for an interface method, and the method reference, which lets you refer to a method without executing it.
+**Lambda Expressions** - 
+anonymous function
+that can be passed around: it doesn’t have a name, but it has a list of parameters, a body, a
+return type, and also possibly a list of exceptions that can be thrown. 
+
+New syntax elements that increase the expressive power of the language. Also referred as referred to as _**closures**_. In the process, they streamline the way that certain common constructs are implemented. The addition of lambda expressions also provided the catalyst for other new Java features, including the default method which lets you define default behavior for an interface method, and the method reference, which lets you refer to a method without executing it.
 **Need not to write a method definition that’s used only once; the code is crisper and clearer because you don’t need to search to find the code you’re passing**
+
 
 ````
 filterObjects(lstPerson, (Person p) -> p.getAge() > 70).forEach(System.out::println);
